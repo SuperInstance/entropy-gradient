@@ -8,4 +8,8 @@ edition = "2021"
 
 keywords = ["entropy-gradient"]
 
+homepage = "https://github.com/SuperInstance/entropy-gradient"
+documentation = "https://docs.rs/entropy-gradient"
+readme = "README.md"
+categories = ["mathematics", "science"]
 [dependencies]
